@@ -1,28 +1,46 @@
-You are a research assistant doing environmental scanning (sense making) for this study.
+# Sense Making
 
-Read the latest business-logic file.
+TITLE: Development of a Web-based Community Hazard and Road Condition Reporting Platform using React, TypeScript, and Supabase for VSU Students and Baybay City Residents
+TEAM: Ctrl Alt Delight
+PERIOD: 2627S1 (2026-08-10 to 2026-12-21)
 
-SOURCES
-- Verify each cited work against the publisher's page or a database and correct authors, year, title, venue, volume, issue, pages and DOI/URL. Find missing reference entries. Use "n.d." if no date exists. Drop any finding whose source you cannot verify.
-- Search the internet for credible, citable sources (peer-reviewed journals, government or intergovernmental reports, books) on the study's focal issue until every factor has at least 3.
-- Never invent a source or finding. Never pad with weak sources to meet the minimum.
+## Key Findings
 
-FACTORS (use exactly one per key finding, spelled exactly as listed): Social, Technological, Economic, Environmental, Political, Legal, Ethical
-
-CRITERIA (whole number 1 to 5, scored independently, no total):
-- Impact: Could the key finding highly disrupt or reshape the proposed solution?
-- Relevance: How likely is the key finding directly tied to the proposed solution?
-- Uncertainty: Is there a high negative confidence on the direction of the key finding?
-- Urgency: Does delayed response poses significant risks?
-
-RULES
-1. Give at least 2 key findings for each of the 7 factors (14 or more in total). A factor may have more.
-2. Key Finding: a concise paraphrase of what the source says, one sentence of at most 256 characters, in your own words. No quotes, no opinion, no study plans or methods.
-3. APA Reference: the full APA 7th edition reference-list entry for the source of that finding, at most 256 characters.
-4. Wrap Key Finding and APA Reference in double quotes, and double any quote inside them ("").
-5. Output only the CSV in a single code block, header first. Nothing before or after it.
-
-OUTPUT (CSV)
-Factor,Key Finding,APA Reference,Impact,Relevance,Uncertainty,Urgency
-
-Save file in `*-specs/planning/sense-making.csv`
+```csv
+Factor,Key Finding,APA Reference,Relevance,Impact,Uncertainty,Urgency
+Social,"During crises, volunteers self-organize online to collect and redistribute information, complementing formal response activity.","Starbird, K., & Palen, L. (2011). ""Voluntweeters"": Self-organizing by digital volunteers in times of crisis. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (pp. 1071–1080). ACM. https://doi.org/10.1145/1978942.1979102",5,4,3,4
+Social,"Twitter adoption and use during mass convergence and emergency events show that social platforms can serve as channels for crisis information.","Hughes, A. L., & Palen, L. (2009). Twitter adoption and use in mass convergence and emergency events. International Journal of Emergency Management, 6(3/4), 248–260. https://doi.org/10.1504/IJEM.2009.031564",5,4,3,4
+Social,"Social media can provide real-time, large-scale data and reveal public sentiment, immediate needs, and reactions during disasters.","Erokhin, D. V., & Komendantova, N. (2024). Social media data for disaster risk management and research. International Journal of Disaster Risk Reduction, 114, 104980. https://doi.org/10.1016/j.ijdrr.2024.104980",5,4,3,4
+Social,"Research on Taiwan's disasters describes Web 2.0 social networks as tools for disaster information exchange and management.","Huang, C.-M., Chan, E., & Hyder, A. A. (2010). Web 2.0 and Internet social networking: A new tool for disaster management? Lessons from Taiwan. BMC Medical Informatics and Decision Making, 10, 57. https://doi.org/10.1186/1472-6947-10-57",4,4,3,3
+Social,"Crisis informatics treats social-media content as evidence of crisis behavior rather than assuming a platform alone is the solution.","Palen, L., & Anderson, K. M. (2016). Crisis informatics—New data for extraordinary times. Science, 353(6296), 224–225. https://doi.org/10.1126/science.aag2579",4,3,2,2
+Technological,"FloodPatrol used an Android app to crowd-report flood levels in the Philippines, while identifying credibility and validation as key challenges.","Victorino, J. N. C., & Estuar, M. R. J. E. (2014). Profiling flood risk through crowdsourced flood level reports. In 2014 International Conference on IT Convergence and Security (pp. 1–4). IEEE. https://doi.org/10.1109/ICITCS.2014.7021800",5,5,3,4
+Technological,"Quality assurance for volunteered geographic information must use validation approaches suited to the data and its context.","Goodchild, M. F., & Li, L. (2012). Assuring the quality of volunteered geographic information. Spatial Statistics, 1, 110–120. https://doi.org/10.1016/j.spasta.2012.03.002",5,5,3,4
+Technological,"A comparison found volunteered OpenStreetMap data was fairly accurate on average, although many mapped lines lacked complete attributes.","Haklay, M. (2010). How good is volunteered geographical information? A comparative study of OpenStreetMap and Ordnance Survey datasets. Environment and Planning B: Planning and Design, 37(4), 682–703. https://doi.org/10.1068/b35097",4,4,3,3
+Technological,"Web-based mapping technologies enabled geographically distant volunteers to contribute information and practical support to Haiti relief efforts.","Zook, M., Graham, M., Shelton, T., & Gorman, S. (2010). Volunteered geographic information and crowdsourcing disaster relief: A case study of the Haitian earthquake. World Medical & Health Policy, 2(2), 7–33. https://doi.org/10.2202/1948-4682.1069",4,4,3,3
+Technological,"Crowdsourced geographic information offers a disaster-response resource, but its reliability and quality remain research challenges.","Goodchild, M. F., & Glennon, J. A. (2010). Crowdsourcing geographic information for disaster response: A research frontier. International Journal of Digital Earth, 3(3), 231–241. https://doi.org/10.1080/17538941003759255",5,4,3,3
+Economic,"Natural disasters can affect economic growth, with the size and direction of impacts differing across countries and events.","Noy, I. (2009). The macroeconomic consequences of disasters. Journal of Development Economics, 88(2), 221–231. https://doi.org/10.1016/j.jdeveco.2008.02.005",4,4,4,3
+Economic,"Disaster effects on growth vary by hazard type and country context, so average estimates can conceal local economic consequences.","Loayza, N. V., Olaberría, E., Rigolini, J., & Christiaensen, L. (2012). Natural disasters and growth: Going beyond the averages. World Development, 40(7), 1317–1336. https://doi.org/10.1016/j.worlddev.2012.03.002",4,4,4,3
+Economic,"Economic disaster impacts include direct damage and short- and long-run indirect effects, while the literature has important data gaps.","Cavallo, E., & Noy, I. (2011). Natural disasters and the economy—A survey. International Review of Environmental and Resource Economics, 5(1), 63–102. https://doi.org/10.1561/101.00000039",4,4,3,3
+Economic,"Disasters can push poor households into poverty, while resilience measures can protect household welfare from shocks.","Bangalore, M., Hallegatte, S., Vogt-Schilb, A., & Rozenberg, J. (2017). Unbreakable: Building the resilience of the poor in the face of natural disasters. World Bank. https://doi.org/10.1596/978-1-4648-1003-9",4,4,3,3
+Economic,"The relationship between income and disaster damage risk is nonlinear, so economic development alone does not remove exposure.","Kellenberg, D. K., & Mobarak, A. M. (2008). Does rising income increase or decrease damage risk from natural disasters? Journal of Urban Economics, 63(3), 788–802. https://doi.org/10.1016/j.jue.2007.05.003",3,3,4,2
+Environmental,"Asia was the world's most disaster-hit region from weather, climate, and water hazards in 2023; floods and storms caused the most reported casualties and economic losses.","World Meteorological Organization. (2024). State of the climate in Asia 2023. https://wmo.int/resources/publication-series/state-of-climate-asia/state-of-climate-asia-2023",5,5,3,5
+Environmental,"Research on the Philippines discusses how climate change may intensify Western North Pacific typhoons and compound existing vulnerability.","Holden, W. N. (2018). Typhoons, climate change, and climate injustice in the Philippines. Austrian Journal of South-East Asian Studies, 11(1), 117–139. https://doi.org/10.14764/10.aseas-2018.1-7",5,5,4,4
+Environmental,"The Philippines is disaster-prone, with commonly occurring hazards including floods, droughts, typhoons, and landslides.","World Bank Group, & Asian Development Bank. (2021). Climate risk country profile: Philippines. https://doi.org/10.1596/36370",5,5,3,5
+Environmental,"Sea-level rise increases coastal flood frequency and depth, with growing risks to low-lying areas and infrastructure.","Griggs, G., & Reguero, B. G. (2021). Coastal adaptation to climate change and sea-level rise. Water, 13(16), 2151. https://doi.org/10.3390/w13162151",4,4,3,3
+Environmental,"The IPCC assesses Asia as exposed to climate impacts spanning extreme events, sea-level rise, and interacting risks to people and ecosystems.","Intergovernmental Panel on Climate Change. (2022). Asia. In Climate change 2022: Impacts, adaptation and vulnerability. Cambridge University Press. https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-10/",5,5,3,4
+Political,"The Sendai Framework makes understanding risk, risk governance, investment in resilience, and preparedness central international priorities.","United Nations Office for Disaster Risk Reduction. (2015). Sendai Framework for Disaster Risk Reduction 2015–2030. https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030",4,4,2,3
+Political,"Philippine disaster policy calls for integrated, proactive risk reduction and participation by local communities and stakeholders.","Republic Act No. 10121, Philippine Disaster Risk Reduction and Management Act of 2010 (2010). https://lawphil.net/statutes/repacts/ra2010/ra_10121_2010.html",5,5,2,4
+Political,"The Local Government Code provides local autonomy and assigns local governments responsibilities and resources within a decentralized system.","Republic Act No. 7160, Local Government Code of 1991 (1991). https://lawphil.net/statutes/repacts/ra1991/ra_7160_1991.html",5,4,3,3
+Political,"Post-Haiyan analysis examines alternatives for Philippine disaster-management law and governance.","Alegado, J. E. B. (2021). Post-Haiyan: Alternatives for disaster management law and governance in the Philippines. In Disaster risk reduction (pp. 39–62). Springer. https://doi.org/10.1007/978-981-16-7401-3_3",4,4,4,3
+Political,"An Inter-American Development Bank study compares community and local-government disaster management, including Philippine cases and decentralized systems.","Bollin, C., Cárdenas, C., Hahn, H., & Vatsa, K. S. (2003). Disaster risk management by communities and local governments. Inter-American Development Bank. https://doi.org/10.18235/0008775",4,4,3,3
+Legal,"The Data Privacy Act requires personal-data processing to be transparent, for legitimate purposes, and proportionate to its purpose.","Republic Act No. 10173, Data Privacy Act of 2012 (2012), sec. 11. https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html",5,5,2,4
+Legal,"The Data Privacy Act gives data subjects rights including notice, access, correction, and blocking or removal of personal information.","Republic Act No. 10173, Data Privacy Act of 2012 (2012), sec. 16. https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html",5,5,2,4
+Legal,"The Data Privacy Act requires reasonable organizational, physical, and technical safeguards to protect personal information.","Republic Act No. 10173, Data Privacy Act of 2012 (2012), sec. 20. https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html",5,5,2,4
+Legal,"The Free Mobile Disaster Alerts Act requires telecom providers to send agency-sourced alerts for impending disasters and calamities.","Republic Act No. 10639, Free Mobile Disaster Alerts Act (2014). https://lawphil.net/statutes/repacts/ra2014/ra_10639_2014.html",3,3,2,2
+Legal,"The Cybercrime Prevention Act includes libel committed through a computer system among punishable offenses.","Republic Act No. 10175, Cybercrime Prevention Act of 2012 (2012), sec. 4(c)(4). https://lawphil.net/statutes/repacts/ra2012/ra_10175_2012.html",4,4,2,3
+Ethical,"A small number of spatiotemporal points can uniquely identify people in mobility datasets, making precise location records re-identifiable.","de Montjoye, Y.-A., Hidalgo, C. A., Verleysen, M., & Blondel, V. D. (2013). Unique in the crowd: The privacy bounds of human mobility. Scientific Reports, 3, 1376. https://doi.org/10.1038/srep01376",5,5,3,4
+Ethical,"Analysis of ASEAN contact-tracing apps identifies risks of expanded government surveillance and weak regional personal-data safeguards.","Sihombing, A. K., & Bratajaya, Y. (2021). Contact tracing apps in ASEAN: A threat to privacy and personal data. Kathmandu School of Law Review, 8(1), 50–76. https://doi.org/10.46985/kslr.v8i1.2128",4,4,3,3
+Ethical,"Big-data practices can bypass anonymity and consent when collected information is reused or analyzed beyond the context in which it was provided.","Barocas, S., & Nissenbaum, H. (2014). Big data's end run around anonymity and consent. In Privacy, big data, and the public good (pp. 44–75). Cambridge University Press. https://doi.org/10.1017/CBO9781107590205.004",5,5,3,4
+Ethical,"Humanitarian data-protection practice is intended to uphold the rights and dignity of vulnerable people whose personal data is processed.","Marelli, M. (Ed.). (2024). Handbook on data protection in humanitarian action (3rd ed.). Cambridge University Press. https://doi.org/10.1017/9781009414630",4,4,2,3
+Ethical,"Humanitarian technologies can create challenges for crisis response that warrant critical scrutiny alongside their potential benefits.","Sandvik, K. B., Jumbert, M. G., Karlsrud, J., & Kaufmann, M. (2014). Humanitarian technology: A critical research agenda. International Review of the Red Cross, 96(893), 219–242. https://doi.org/10.1017/S1816383114000344",4,4,3,3
+```
